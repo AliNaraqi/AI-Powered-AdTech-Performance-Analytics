@@ -1,0 +1,15 @@
+prompt_version: "1.0.0"
+provider: ollama
+max_evidence_rows: 40
+# Free-form SQL may read only these relations. User-level impression
+# tables are intentionally absent.
+allowed_relations:
+  - mart_campaign_daily
+  - mart_delivery_daily
+  - mart_campaign_pacing
+  - mart_reconciliation
+  - mart_anomalies
+  - vw_attribution_campaign
+  - vw_conversion_summary
+  - campaign_metadata
+max_rows: 500

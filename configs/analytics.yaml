@@ -1,0 +1,33 @@
+seed: 42
+lookback_days: 7
+anomaly:
+  window: 7
+  min_history: 5
+  z_threshold: 3.5
+  high_z: 5.0
+  min_impressions_for_rates: 80
+  min_relative_change: 0.30
+  # Daily CPA and conversion counts are too sparse for a stable MAD baseline.
+  # Those movements are reviewed in the period comparison instead.
+  metrics:
+    - ctr_pct
+    - cpm_proxy
+    - cpc_proxy
+    - impressions
+    - spend_proxy
+pacing:
+  under: 0.90
+  over: 1.10
+diagnostics:
+  min_impressions: 100
+  min_conversions: 5
+  ctr_confidence: 0.95
+reconciliation:
+  relative_tolerance: 0.05
+  absolute_tolerance: 0.51
+demo:
+  users: 60000
+  impressions_per_user: 4
+  campaigns: 20
+  days: 30
+  conversion_probability: 0.12

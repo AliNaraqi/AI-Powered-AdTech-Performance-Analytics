@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img" aria-labelledby="title desc">
+  <title id="title">Advertising analytics architecture</title>
+  <desc id="desc">Synthetic or Criteo impressions and synthetic plans are validated, stored in Parquet and DuckDB, turned into SQL marts, then read by diagnostics, attribution, approved tools, the assistant, and Streamlit.</desc>
+  <style>
+    .box { fill: #f7f4ee; stroke: #0F6E6E; stroke-width: 1.6; }
+    .label { font-family: Helvetica, Arial, sans-serif; font-size: 15px; fill: #1c2430; }
+    .small { font-family: Helvetica, Arial, sans-serif; font-size: 12px; fill: #3d4a57; }
+    .arrow { stroke: #0F6E6E; stroke-width: 1.6; fill: none; marker-end: url(#head); }
+  </style>
+  <defs>
+    <marker id="head" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#0F6E6E"/>
+    </marker>
+  </defs>
+  <rect class="box" x="30" y="30" width="210" height="64" rx="8"/>
+  <text class="label" x="46" y="56">Synthetic impressions</text>
+  <text class="small" x="46" y="76">or a Criteo file</text>
+  <rect class="box" x="30" y="114" width="210" height="64" rx="8"/>
+  <text class="label" x="46" y="140">Synthetic budgets</text>
+  <text class="small" x="46" y="160">and external reports</text>
+  <path class="arrow" d="M240 62 H268 V104 H300"/>
+  <path class="arrow" d="M240 146 H268 V104"/>
+  <rect class="box" x="300" y="72" width="150" height="64" rx="8"/>
+  <text class="label" x="332" y="108">Validation</text>
+  <path class="arrow" d="M450 104 H490"/>
+  <rect class="box" x="490" y="72" width="180" height="64" rx="8"/>
+  <text class="label" x="510" y="98">Parquet and DuckDB</text>
+  <text class="small" x="518" y="118">study-day partitions</text>
+  <path class="arrow" d="M670 104 H710"/>
+  <rect class="box" x="710" y="72" width="170" height="64" rx="8"/>
+  <text class="label" x="754" y="108">SQL marts</text>
+  <path class="arrow" d="M795 136 V168 H375 V200"/>
+  <path class="arrow" d="M795 168 H685 V200"/>
+  <rect class="box" x="250" y="200" width="250" height="64" rx="8"/>
+  <text class="label" x="276" y="226">Diagnostics and pacing</text>
+  <text class="small" x="286" y="246">anomalies, comparisons</text>
+  <rect class="box" x="560" y="200" width="250" height="64" rx="8"/>
+  <text class="label" x="586" y="226">Attribution and reports</text>
+  <text class="small" x="612" y="246">credits, reconciliation</text>
+  <path class="arrow" d="M375 264 V292 H500 V320"/>
+  <path class="arrow" d="M685 264 V292 H500"/>
+  <rect class="box" x="360" y="320" width="280" height="56" rx="8"/>
+  <text class="label" x="442" y="352">Approved tools</text>
+  <path class="arrow" d="M500 376 V404"/>
+  <rect class="box" x="360" y="404" width="280" height="56" rx="8"/>
+  <text class="label" x="412" y="436">Assistant and Streamlit</text>
+</svg>
